@@ -1,0 +1,40 @@
+:root{--ink:#5a1730;--soft:#9b4a63;--btn:#e5384f;--card:#fffaf8;--line:#f3c6d1;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}
+body{background:radial-gradient(circle at 50% 48%,#fff,#ffe3ea);color:var(--ink);font:400 1rem/1.6 Mali,"Segoe UI",sans-serif;text-align:center;-webkit-user-select:none;user-select:none}
+[hidden]{display:none!important}
+#stage{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:pointer}
+h1{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 20px);margin:0;padding:0 16px;font-size:clamp(1.5rem,6vw,2.5rem);line-height:1.3;pointer-events:none}
+.dock{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;color:var(--soft)}
+.dock button{pointer-events:auto}
+button{font:600 1rem Mali,sans-serif;color:#fff;background:var(--btn);border:0;border-radius:99px;padding:.5em 1.3em;cursor:pointer;box-shadow:0 8px 24px #e5384f55}
+button:focus-visible{outline:3px solid var(--ink)}
+.screen{position:fixed;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;padding:16px;background:#fff4f6ee}
+.box{width:min(480px,100%);max-height:100%;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:0 20px 50px #ff8ca54d}
+.box h2{margin:0 0 8px}
+#dots{font-size:1.8rem;letter-spacing:.3em;color:var(--btn);min-height:1.8em}
+#pad{display:grid;grid-template-columns:repeat(3,66px);gap:12px;justify-content:center}#pad button{height:56px;padding:0;background:#fff;color:var(--ink);box-shadow:0 4px 15px #ffb6c155;border:1px solid var(--line)}
+#dlg{background:#14061099}#letter{white-space:pre-line;min-height:12em}
+#gifts button{font-size:2rem;background:none;box-shadow:none;padding:0 8px}
+#reel{position:fixed;left:0;right:0;top:18%;overflow:hidden;z-index:2}
+#track{display:flex;width:max-content;animation:run 22s linear infinite;padding:20px 0}#track:hover{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+figure{margin:0 11px;width:150px;background:#fff;padding:8px 8px 4px;border-radius:4px;box-shadow:0 8px 22px #0003;rotate:-4deg;cursor:zoom-in;font-size:.85rem}
+figure:nth-child(even){rotate:4deg}figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+#lb{background:#140610e0;cursor:zoom-out;z-index:8}#lb img{width:min(88vw,70vh);border-radius:12px}
+#mu{position:fixed;left:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:9;background:#ff8fa8;padding:.3em .8em}
+footer{position:fixed;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 8px);font-size:.75rem;color:var(--soft);z-index:9}
+@media(prefers-reduced-motion:reduce){#track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+body{background:radial-gradient(circle at 50% 55%,#4a1650,#1c0a2e 55%,#07040f);color:#ffe3ee}
+.box{color:var(--ink)}.dock,footer{color:#ffc9da}h1{text-shadow:0 0 18px #ff5c8a}
+.screen{background:#0b0416b0}#dlg{background:#0b041699}
+#sky,#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}#fx{z-index:7}
+#intro,#mo{background:#0b0416f2;color:#ffe3ee;flex-direction:column;gap:18px}#mo{z-index:6;background:#000;padding:0}#moc{position:absolute;inset:0;width:100%;height:100%}
+#say{font-size:clamp(1.6rem,7vw,3rem);max-width:18ch;white-space:pre-line}#say.chat{font-size:1.05rem;text-align:left;max-width:34ch;border:2px solid #ff8fb8;border-radius:14px;padding:16px;background:#fff1}
+#say.big{font-size:clamp(3rem,16vw,7rem);font-weight:600;text-shadow:0 0 24px #ff2f92}
+.skip{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;background:#ffffff26}
+.bl{position:fixed;bottom:-110px;width:44px;height:56px;border-radius:50%;z-index:6;pointer-events:none;animation:up 6s ease-in forwards}.bl:after{content:"";position:absolute;top:100%;left:50%;height:50px;border-left:1px solid #fff9}
+@keyframes up{to{transform:translateY(-130vh) rotate(12deg)}}
+.wow{position:fixed;left:0;right:0;top:40%;z-index:8;pointer-events:none;font-size:clamp(2.2rem,11vw,5rem);font-weight:600;color:#fff;text-shadow:0 0 18px #ff69b4,0 0 40px #ff2f92;animation:wow 5s forwards}
+@keyframes wow{0%{opacity:0;scale:.5}15%{opacity:1;scale:1.1}25%{scale:1}85%{opacity:1}100%{opacity:0}}
+#mem{background:#28081ef2;color:#fff;flex-direction:column;z-index:8}#cards{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:24px calc(50% - 120px)}
+.card{flex:0 0 240px;scroll-snap-align:center;background:#fff;color:var(--ink);padding:12px;border-radius:6px;rotate:-3deg}.card:nth-child(even){rotate:2deg}.card div{font-size:5rem;background:#ffe0ee}

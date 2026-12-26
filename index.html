@@ -1,0 +1,26 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Chúc mừng sinh nhật Vy</title>
+<meta name="claude:search" content="Trang thiệp chúc mừng sinh nhật Vy bằng tiếng Việt, có bánh kem 3D bằng hạt sáng. Mở khóa, xoay bánh, thổi nến, đọc thư, mở quà và xem ảnh. Tông hồng trắng.">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style/main.css"></head><body>
+<canvas id="sky"></canvas><canvas id="stage" aria-label="Bánh sinh nhật 3D, chạm để thổi nến" tabindex="0"></canvas>
+<h1 id="ttl">Chúc mừng sinh nhật,<br>Vy!</h1>
+<div class="dock"><span id="cap">Vuốt để xoay, chạm vào bánh để thổi nến.</span><button id="again" hidden>Bánh sinh nhật</button><button id="memBtn" hidden>Kỷ niệm của mình</button></div>
+<div id="reel" hidden><div id="track"></div></div>
+<div class="screen" id="lock"><div class="box"><h2>Nhập pass nha</h2><div>Gợi ý: năm nay là năm nào?</div><div id="dots" aria-live="polite">○○○○</div><div id="pad"></div></div></div>
+<div class="screen" id="dlg" hidden><div class="box" role="dialog" aria-modal="true"><h2>Gửi Vy 💌</h2><p id="letter"></p><div id="gifts"></div><p id="gm" aria-live="polite"></p><button id="close">Xem ảnh của mình</button></div></div>
+<div class="screen" id="lb" hidden><img id="big" alt="Ảnh phóng to"></div>
+<canvas id="fx"></canvas><div class="screen" id="intro" hidden><button class="skip" id="sk1">Bỏ qua</button><div id="say" aria-live="polite"></div></div>
+<div class="screen" id="mo" hidden><canvas id="moc"></canvas><button class="skip" id="sk2">Bỏ qua</button><button class="skip" id="home" style="left:12px;right:auto">🎂 Về bánh kem</button></div>
+<div class="screen" id="mem" hidden><h2>💞 Kỷ niệm của mình</h2><p id="days"></p><div id="cards"></div><button id="mx">Đóng</button></div>
+<button id="mu" hidden>🎵</button><footer>© Thái Sudo</footer>
+<audio id="song" loop src="music/music.mp3"></audio>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script/photo-data.js"></script>
+<script src="script/config.js"></script>
+<script src="script/main.js"></script>
+<script src="script/story.js"></script>
+<script src="script/effects.js"></script>
+<script src="script/cake.js"></script>
+</body></html>
